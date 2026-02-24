@@ -9,5 +9,5 @@ data/*.zip
 __pycache__/
 
 # Logs et Configs sensibles
-logs/
+logs/*.log
 .vscode/

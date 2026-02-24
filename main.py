@@ -23,7 +23,7 @@ def load_config(config_path="config.yaml"):
 
 def main() -> None:
 
-    setup_logging(log_level=logging.DEBUG, log_file="app.log")
+    setup_logging(log_level=logging.DEBUG, log_file="logs/app.log")
     logger = logging.getLogger(__name__)
     config = load_config()
 
