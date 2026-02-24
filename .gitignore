@@ -1,0 +1,13 @@
+# Environnement Conda
+.conda/
+
+# Données 
+data/*.csv
+data/*.zip
+
+# Python
+__pycache__/
+
+# Logs et Configs sensibles
+logs/
+.vscode/
